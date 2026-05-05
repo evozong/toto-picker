@@ -16,7 +16,7 @@ Tip: 'o' will open the main page on your browser.
 ## Deploy
 1. npm run build
 2. npm run publish
-3. Push to origin/master on Github. Github actions will then deploy the site onto Github Pages.
+3. Push to origin/main on Github. Github actions will then deploy the site onto Github Pages.
 
 # Archive Info
 
